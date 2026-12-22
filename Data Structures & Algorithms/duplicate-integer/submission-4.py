@@ -1,0 +1,15 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        boolean = False
+        nums.sort()
+        for i in range(0,len(nums)-1):
+            if nums[i] == nums[i+1] :
+                boolean = True
+                break
+        return boolean
+
+
+        
+
+
+        
